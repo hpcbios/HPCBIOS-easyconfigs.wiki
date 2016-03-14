@@ -17,4 +17,4 @@
 * Pablo shared some of his preferences. Older compilers for better stability and fewer problems.
 * Support for older compilers essential, but effort to have newer toolchains available where possible.
   * Need to support 4.8 and possibly older (goolf-1.4.10, goolf-1.7.20). 
-* Ben shared some (documentation)[https://github.com/FredHutch/easybuild-life-sciences]
+* Ben shared some [documentation](https://github.com/FredHutch/easybuild-life-sciences)
