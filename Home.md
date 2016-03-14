@@ -5,5 +5,4 @@ A place for the information and coordination effort of contributors to EasyBuild
 
 ## Conference Calls
 
-ConCalls/20160310-First-Meeting
-
+[ConCalls/20160310-First-Meeting](ConCalls/20160310-First-Meeting)
